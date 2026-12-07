@@ -28,3 +28,5 @@ def extract(text: str) -> Extraction:
 
 def embed(texts: list[str]) -> list[list[float]]:
     return [embeddings(model=EMBED_MODEL, prompt=text).embedding for text in texts]
+
+
